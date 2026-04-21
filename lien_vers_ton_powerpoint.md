@@ -1,1 +1,0 @@
-[Voir la présentation PDF](https://github.com/aiolah/HomeTrainer-Game/blob/main/docs/pr%C3%A9sentation.pdf)
