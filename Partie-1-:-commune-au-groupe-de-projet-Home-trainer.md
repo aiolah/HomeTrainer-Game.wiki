@@ -1,5 +1,3 @@
-# Partie 1 : commune au groupe de projet Home trainer
-
 Page principale qui décrit le projet global.
 
 ## Liens importants
