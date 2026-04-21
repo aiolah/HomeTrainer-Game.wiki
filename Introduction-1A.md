@@ -22,9 +22,6 @@ via le protocole **MQTT** :
 |---------|------|
 | Gyroscope MPU-6050 | Détection de l'angle de braquage du guidon |
 | Capteur MAX30102 | Fréquence cardiaque (BPM) et saturation en oxygène (SpO2) |
-| Température (MAX30102) | Température corporelle intégrée |
-| Bouton poussoir | Déclenchement manuel de la mesure de pouls |
-| Buzzer piézo | Retour sonore musical selon l'état physique du cycliste |
 
 Les données sont reçues par **Node-RED** (tournant sur Raspberry Pi), qui les 
 redistribue via **WebSocket** vers le jeu vidéo, permettant :
