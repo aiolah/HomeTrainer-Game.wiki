@@ -1,8 +1,8 @@
-- [🏠 Home](Home)
+- [Home](Home)
 
-- [📄 Partie 1 : commune](Partie-1-:-commune-au-groupe-de-projet-Home-trainer)
+- [Partie 1 : commune](Partie-1-:-commune-au-groupe-de-projet-Home-trainer)
 
-- [📘 Wiki groupe 1A](Wiki-groupe-1A)
+- [Wiki groupe 1A](Wiki-groupe-1A)
   - [Introduction](Introduction-1A)
   - [Un aperçu](Apercu-1A)
   - [Les prérequis](Prerequis-1A)
