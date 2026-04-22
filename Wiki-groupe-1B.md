@@ -49,9 +49,9 @@ Le système se lance en musique avec le son d'une ouverture de coffre dans les j
 Voici la liste des composants nécessaire au projet : 
 | Composant | Référence / Modèle | Rôle dans le projet |
 |----------|-------------------|---------------------|
-| Home Trainer |  | Génère les données de vitesse via les capteurs |
+| Home Trainer | Home Trainer Tacx Flow Smart | Génère les données de vitesse via les capteurs |
 | Carte microcontrôleur | [Arduino UNO R4 Mini WiFi](https://docs.arduino.cc/resources/datasheets/ABX00087-datasheet.pdf) | Cerveau du système : acquisition du rythme cardiaque, gestion du bouton, des LEDs, du haut-parleur et communication WiFi/MQTT |
-| Raspberry Pi (avec Mosquitto et Node-RED) | MQTT + WebSockets | Sert de serveur local : héberge le broker MQTT (Mosquitto) pour la gestion des messages et Node-RED pour le traitement, la visualisation et la transmission en temps réel des données vers les interfaces utilisateur |
+| Raspberry Pi (avec Mosquitto et Node-RED) | [Raspberry PI 4 Model B](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) | Sert de serveur local : héberge le broker MQTT (Mosquitto) pour la gestion des messages et Node-RED pour le traitement, la visualisation et la transmission en temps réel des données vers les interfaces utilisateur |
 | Capteur de pulsations | [KY-039 HS](https://joy-it.net/files/files/Produkte/SEN-KY039HS/SEN-KY039HS-Manual-21-05-19.pdf) | Mesure du rythme cardiaque par détection optique (capteur infrarouge) |
 | Bouton poussoir | [Fonctionnement du bouton](https://arduino.blaisepascal.fr/le-bouton-poussoir/) | Démarrage de la prise de mesure du pouls |
 | LEDs | [LED + résistance (≈380 Ω)](https://arduino.blaisepascal.fr/cabler-une-led/)| Indication visuelle lors de la détection d’un battement cardiaque |
