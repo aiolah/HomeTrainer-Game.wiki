@@ -5,8 +5,6 @@
 Cette section présente la méthode de câblage du système, les précautions essentielles 
 à respecter ainsi qu'un tableau de correspondance des pins et des photos du montage.
 
----
-
 ## Règles de sécurité — À respecter en priorité
 
 Avant toute manipulation :
@@ -15,8 +13,6 @@ Avant toute manipulation :
 - Vérifier la polarité (VCC / GND) deux fois
 - Ne **JAMAIS** brancher du 5V sur un pin 3.3V (MPU-6050 et MAX30102 fonctionnent en 3.3V)
 - Faire valider le montage avant la première mise sous tension
-
----
 
 ## Points d'attention par composant
 
@@ -28,8 +24,6 @@ Avant toute manipulation :
 | Tension > 5V sur pin digital | Grillage du pin | Ne pas dépasser 5V |
 | Courant > 40mA par pin | Destruction du pin | Utiliser résistance de limitation (220Ω sur LED) |
 | Courant total > 200mA (3.3V) | Régulateur HS | Alimenter MPU-6050 et MAX30102 en 3.3V uniquement |
-
----
 
 ## Procédure de montage sécurisée
 
@@ -57,8 +51,6 @@ Avant toute manipulation :
 - Ajouter les capteurs un par un :
   **MPU-6050 → MAX30102 → Bouton → LED → Buzzer**
 - Tester entre chaque ajout via le **Serial Monitor**
-
----
 
 ## 🧾 Schéma explicatif de branchement
 
