@@ -33,9 +33,6 @@ Permet de mesurer :
 - la fréquence cardiaque (BPM) par photopléthysmographie infrarouge
 - la saturation en oxygène (SpO₂)
 - la température corporelle
-
-Le MAX30102 est connecté en I2C à l'adresse `0x57`. Le cycliste pose le doigt sur 
-le capteur pour déclencher la mesure.
 ---
 
 ### Application Micro Blue Remote — Manette Bluetooth
