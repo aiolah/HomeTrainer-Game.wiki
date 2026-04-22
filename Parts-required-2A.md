@@ -5,12 +5,7 @@ Ce projet fait appel à plusieurs composants électroniques soigneusement sélec
 - des capteurs embarqués sur le guidon pour détecter le mouvement et surveiller l'état physiologique du cycliste
 - des éléments de connectique et de prototypage pour l'assemblage du circuit
 
----
-
 ## Composants principaux
-
----
-
 ### Arduino Uno R4 WiFi — Microcontrôleur
 
 Base du système, assure :
