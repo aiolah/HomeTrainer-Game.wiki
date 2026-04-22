@@ -82,6 +82,12 @@ Voici la liste des composants nécessaire au projet :
 
 ![Circuit Arduino_final_final](https://github.com/user-attachments/assets/e1ccb791-e200-4dda-89fb-e934761161d1)
 
+## Flows Node-Red
+
+<img width="1250" height="auto" alt="flow_node_red_global" src="https://github.com/user-attachments/assets/3f0546f7-d8c2-4bc2-b6b0-609213d431e5" />
+<br>
+<img width="500" height="auto" alt="flow_node_red_vitesse" src="https://github.com/user-attachments/assets/34ec0645-6b1b-4599-b119-7de88c8b7f04" />
+
 ## Critiques
 
 Nous aurions pu optimiser les websockets en regroupant tous les websockets en un seul. Toutes les données reçues par le Raspberry Pi auraient ainsi été envoyées en une seule fois via un seul noeud. Cela aurait permis à l'application du jeu en JS de n'être connectée qu'à un seul websocket et d'actualiser les valeurs reçues dans l'interface en une seule fonction.
