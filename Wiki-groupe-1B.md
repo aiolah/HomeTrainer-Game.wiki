@@ -87,6 +87,9 @@ Voici la liste des composants nécessaire au projet :
 <img width="1250" height="auto" alt="flow_node_red_global" src="https://github.com/user-attachments/assets/3f0546f7-d8c2-4bc2-b6b0-609213d431e5" />
 <br>
 <img width="500" height="auto" alt="flow_node_red_vitesse" src="https://github.com/user-attachments/assets/34ec0645-6b1b-4599-b119-7de88c8b7f04" />
+<br>
+<img width="1000" height="auto" alt="Dashboard_NodeRed_cropped" src="https://github.com/user-attachments/assets/be37372d-dbd6-40a1-acec-ebbc4b6e09de" />
+
 
 ## Critiques
 
