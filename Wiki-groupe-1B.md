@@ -8,13 +8,16 @@ Le système se lance en musique avec le son d'une ouverture de coffre dans les j
 <br>
 
 ## Diagrammes du projet
-### Topic homeTrainerCastres/Group2-A/Bouton
-<!-- <img width="1228" height="220" alt="bouton" src="https://github.com/user-attachments/assets/63add383-ac7f-441d-a459-718294e59180" />-->
-<img width="1150" height="206" alt="Topic Bouton (1)" src="https://github.com/user-attachments/assets/d5e39764-e7cb-4e98-9517-3c5946c6858d" />
+
+### Topic homeTrainerCastres3/speed
+<img width="1323" height="574" alt="image" src="https://github.com/user-attachments/assets/a1c5147c-52d4-4f97-aff3-428c17a4ef3f" />
 
 ### Topic homeTrainerCastres/Group2-A/Cœur
 <img width="1182" height="630" alt="image" src="https://github.com/user-attachments/assets/478be43c-1c92-4b94-9457-fb7fe5117886" />
 
+### Topic homeTrainerCastres/Group2-A/Bouton
+<!-- <img width="1228" height="220" alt="bouton" src="https://github.com/user-attachments/assets/63add383-ac7f-441d-a459-718294e59180" />-->
+<img width="1150" height="206" alt="Topic Bouton (1)" src="https://github.com/user-attachments/assets/d5e39764-e7cb-4e98-9517-3c5946c6858d" />
 
 ### Topic homeTrainerCastres/Group2-A/AverageBPM
 <img width="998" height="249" alt="AverageBPM" src="https://github.com/user-attachments/assets/7dde2254-c36d-4670-a53b-9e186e03eb2b" />
