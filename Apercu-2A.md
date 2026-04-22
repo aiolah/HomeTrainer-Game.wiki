@@ -3,7 +3,7 @@
 Ce projet repose sur une architecture évolutive développée en trois phases successives, permettant de contrôler un jeu vidéo depuis le guidon d'un home trainer et de monitorer en continu les paramètres physiologiques du cycliste. L'ensemble est orchestré par un Arduino UNO R4 WiFi et les données sont traitées puis redistribuées via Node-RED vers le jeu.
 
 
-## 🎯 Objectif du système
+## Objectif du système
 
 - Contrôler la direction du vélo virtuel depuis le guidon physique
 - Mesurer les constantes physiologiques du cycliste (BPM, SpO2, température)
@@ -13,7 +13,7 @@ Ce projet repose sur une architecture évolutive développée en trois phases su
 
 ---
 
-## 🧩 Architecture des composants
+## Architecture des composants
 
 ### Arduino Uno R4 WiFi
 - Rôle central du système embarqué sur le guidon
@@ -27,7 +27,7 @@ Ce projet repose sur une architecture évolutive développée en trois phases su
  — mesure la fréquence cardiaque par LEDs infrarouges, la saturation en oxygène (SpO2) et la température corporelle
 ---
 
-## 📦 Matériel requis
+## Matériel requis
 
 | Composant              | Fonction    |
 |------------------------|--------------------|
