@@ -2,7 +2,7 @@
 
 Le flux Node-RED illustre le traitement en temps réel des données transmises par 
 l'Arduino via le protocole **MQTT**.
-<img width="500" height="500" alt="diagrammeDescriptif" src="https://github.com/meriembena/projet-iot/blob/main/images/node-red.png">
+<img width="500" height="500" alt="diagrammeDescriptif" src="https://github.com/aiolah/HomeTrainer-Game/blob/main/images/node-red.png">
 ## Architecture du flux
 
 Pour chaque capteur, un **nœud d'entrée MQTT indépendant** reçoit les mesures et 
