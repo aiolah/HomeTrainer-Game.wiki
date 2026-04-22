@@ -50,11 +50,12 @@ Voici la liste des composants nécessaire au projet :
 | Composant | Référence / Modèle | Rôle dans le projet |
 |----------|-------------------|---------------------|
 | Carte microcontrôleur | [Arduino UNO R4 Mini WiFi](https://docs.arduino.cc/resources/datasheets/ABX00087-datasheet.pdf) | Cerveau du système : acquisition du rythme cardiaque, gestion du bouton, des LEDs, du haut-parleur et communication WiFi/MQTT |
+| Raspberry Pi (avec Mosquitto et Node-RED) | MQTT + WebSockets | Sert de serveur local : héberge le broker MQTT (Mosquitto) pour la gestion des messages et Node-RED pour le traitement, la visualisation et la transmission en temps réel des données vers les interfaces utilisateur |
 | Capteur de pulsations | [KY-039 HS](https://joy-it.net/files/files/Produkte/SEN-KY039HS/SEN-KY039HS-Manual-21-05-19.pdf) | Mesure du rythme cardiaque par détection optique (capteur infrarouge) |
 | Bouton poussoir | [Fonctionnement du bouton](https://arduino.blaisepascal.fr/le-bouton-poussoir/) | Démarrage de la prise de mesure du pouls |
 | LEDs | [LED + résistance (≈380 Ω)](https://arduino.blaisepascal.fr/cabler-une-led/)| Indication visuelle lors de la détection d’un battement cardiaque |
 | Haut-parleur / Buzzer | [GT520](https://www.gotronic.fr/pj2-38027-gt0520-3116.pdf) | Restitution sonore : battements cardiaques et lecture de mélodies. Potentiomètre de volume inclus |
-| Broker MQTT | Broadcast (via Internet) | Transmission des données de rythme cardiaque vers Node-RED |
+| Broker MQTT (Mosquitto) | Broadcast (via Internet) | Transmission des données de rythme cardiaque et de la vitesse du HomeTrainer vers Node-RED |
 | Câbles | [Grove / Dupont](https://makeradvisor.com/tools/jumper-wires-kit-120-pieces/) | Connexion des composants à la carte Arduino |
 | Breadboard | — | Prototypage et montage sans soudure |
 | Alimentation | USB / 5V | Alimentation de la carte Arduino et des composants |
