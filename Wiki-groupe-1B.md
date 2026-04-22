@@ -6,6 +6,7 @@ Le système se lance en musique avec le son d'une ouverture de coffre dans les j
 <br>
 <img width="867" height="663" alt="Photo Iot" src="https://github.com/user-attachments/assets/678c8fa8-03c1-4f8f-967a-95ad4ddc34b8" />
 <br>
+
 ## Diagrammes du projet
 ### Topic homeTrainerCastres/Group2-A/Bouton
 <!-- <img width="1228" height="220" alt="bouton" src="https://github.com/user-attachments/assets/63add383-ac7f-441d-a459-718294e59180" />-->
