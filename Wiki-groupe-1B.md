@@ -45,3 +45,7 @@ Voici la liste des composants nécessaire au projet :
 ## Schéma électrique
 
 ![Circuit Arduino_final_final](https://github.com/user-attachments/assets/e1ccb791-e200-4dda-89fb-e934761161d1)
+
+## Critiques
+
+Nous aurions pu optimiser les websockets en regroupant tous les websockets en un seul. Toutes les données reçues par le Raspberry Pi auraient ainsi été envoyées en une seule fois via un seul noeud. Cela aurait permis à l'application du jeu en JS de n'être connectée qu'à un seul websocket et d'actualiser les valeurs reçues dans l'interface en une seule fonction.
