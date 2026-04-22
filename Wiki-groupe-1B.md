@@ -7,6 +7,7 @@ Le système se lance en musique avec le son d'une ouverture de coffre dans les j
 ## Diagrammes du projet
 ## Prérequis
 ## Les composants nécessaires
+
 Voici la liste des composants nécessaire au projet : 
 | Composant | Référence / Modèle | Rôle dans le projet |
 |----------|-------------------|---------------------|
