@@ -7,6 +7,20 @@ Le système se lance en musique avec le son d'une ouverture de coffre dans les j
 <img width="867" height="663" alt="Photo Iot" src="https://github.com/user-attachments/assets/678c8fa8-03c1-4f8f-967a-95ad4ddc34b8" />
 <br>
 ## Diagrammes du projet
+### Topic homeTrainerCastres/Group2-A/Bouton
+<!-- <img width="1228" height="220" alt="bouton" src="https://github.com/user-attachments/assets/63add383-ac7f-441d-a459-718294e59180" />-->
+<img width="1150" height="206" alt="Topic Bouton (1)" src="https://github.com/user-attachments/assets/d5e39764-e7cb-4e98-9517-3c5946c6858d" />
+
+### Topic homeTrainerCastres/Group2-A/Cœur
+<!-- <img width="1163" height="505" alt="Coeur" src="https://github.com/user-attachments/assets/210ece80-05c9-4b1c-af22-2a3ff08bd5f6" />-->
+<img width="1149" height="499" alt="Topic Coeur (1)" src="https://github.com/user-attachments/assets/c122e37d-c877-459e-942d-984c1f34d719" />
+
+### Topic homeTrainerCastres/Group2-A/AverageBPM
+<img width="998" height="249" alt="AverageBPM" src="https://github.com/user-attachments/assets/7dde2254-c36d-4670-a53b-9e186e03eb2b" />
+
+### Topic homeTrainerCastres/Group2-A/StopMeasure
+<!-- <img width="1355" height="398" alt="StopMeasure" src="https://github.com/user-attachments/assets/19cc72c8-291c-4724-91c1-4c464e1c45d0" />-->
+<img width="1150" height="338" alt="Topic StopMeasure (1)" src="https://github.com/user-attachments/assets/b3c824c7-0229-43e0-be28-15768081b531" />
 <br>
 ## Prérequis
 <br>
