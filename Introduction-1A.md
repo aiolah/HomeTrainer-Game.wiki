@@ -34,11 +34,9 @@ redistribue via **WebSocket** vers le jeu vidéo, permettant :
 
 ## Enjeux et concepts clés abordés
 
-Ce projet illustre plusieurs notions majeures de l'**Internet des Objets (IoT)** 
-appliquées au sport connecté :
+Ce projet illustre plusieurs notions majeures de l'**Internet des Objets (IoT)** :
 
 - acquisition de données inertielles et physiologiques via des capteurs embarqués
-- traitement et intégration de signal sur microcontrôleur (calibration gyroscope, intégration angulaire)
 - communication sans fil via **WiFi / MQTT**
 - passerelle temps réel **MQTT → WebSocket** avec Node-RED
 
