@@ -13,8 +13,8 @@ Le système se lance en musique avec le son d'une ouverture de coffre dans les j
 <img width="1150" height="206" alt="Topic Bouton (1)" src="https://github.com/user-attachments/assets/d5e39764-e7cb-4e98-9517-3c5946c6858d" />
 
 ### Topic homeTrainerCastres/Group2-A/Cœur
-<!-- <img width="1163" height="505" alt="Coeur" src="https://github.com/user-attachments/assets/210ece80-05c9-4b1c-af22-2a3ff08bd5f6" />-->
-<img width="1149" height="499" alt="Topic Coeur (1)" src="https://github.com/user-attachments/assets/c122e37d-c877-459e-942d-984c1f34d719" />
+<img width="1293" height="638" alt="image" src="https://github.com/user-attachments/assets/6144a168-c421-4acf-8467-451e87e99b86" />
+
 
 ### Topic homeTrainerCastres/Group2-A/AverageBPM
 <img width="998" height="249" alt="AverageBPM" src="https://github.com/user-attachments/assets/7dde2254-c36d-4670-a53b-9e186e03eb2b" />
