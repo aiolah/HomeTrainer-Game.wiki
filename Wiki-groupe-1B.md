@@ -4,3 +4,39 @@ Ce projet repose sur un module basé sur Arduino/ESP32 capable de mesurer le ryt
 Le système se lance en musique avec le son d'une ouverture de coffre dans les jeux The Legend of Zelda. Le système intègre également un bouton physique pour lancer la prise de mesure, ainsi qu’un buzzer et une LED pour fournir un retour immédiat à l’utilisateur. En fonction de la fréquence cardiaque moyenne reçue, le module déclenche automatiquement des mélodies emblématiques (thèmes de Star Wars), offrant une interaction ludique et immersive.
 
 <img width="867" height="663" alt="Photo Iot" src="https://github.com/user-attachments/assets/678c8fa8-03c1-4f8f-967a-95ad4ddc34b8" />
+## Diagrammes du projet
+## Prérequis
+## Les composants nécessaires
+Voici la liste des composants nécessaire au projet : 
+| Composant | Référence / Modèle | Rôle dans le projet |
+|----------|-------------------|---------------------|
+| Carte microcontrôleur | [Arduino UNO R4 Mini WiFi](https://docs.arduino.cc/resources/datasheets/ABX00087-datasheet.pdf) | Cerveau du système : acquisition du rythme cardiaque, gestion du bouton, des LEDs, du haut-parleur et communication WiFi/MQTT |
+| Capteur de pulsations | [KY-039 HS](https://joy-it.net/files/files/Produkte/SEN-KY039HS/SEN-KY039HS-Manual-21-05-19.pdf) | Mesure du rythme cardiaque par détection optique (capteur infrarouge) |
+| Bouton poussoir | [Fonctionnement du bouton](https://arduino.blaisepascal.fr/le-bouton-poussoir/) | Démarrage de la prise de mesure du pouls |
+| LEDs | [LED + résistance (≈380 Ω)](https://arduino.blaisepascal.fr/cabler-une-led/)| Indication visuelle lors de la détection d’un battement cardiaque |
+| Haut-parleur / Buzzer | [GT520](https://www.gotronic.fr/pj2-38027-gt0520-3116.pdf) | Restitution sonore : battements cardiaques et lecture de mélodies. Potentiomètre de volume inclus |
+| Broker MQTT | Broadcast (via Internet) | Transmission des données de rythme cardiaque vers Node-RED |
+| Câbles | [Grove / Dupont](https://makeradvisor.com/tools/jumper-wires-kit-120-pieces/) | Connexion des composants à la carte Arduino |
+| Breadboard | — | Prototypage et montage sans soudure |
+| Alimentation | USB / 5V | Alimentation de la carte Arduino et des composants |
+
+## Tableaux des connexions et câblages
+
+| Composant | Broche du composant | Broche Arduino | Remarque |
+|---------|---------------------|---------------|----------|
+| Capteur de pulsations KY-039 HS | VCC | 5V | Alimentation du capteur |
+| Capteur de pulsations KY-039 HS | GND | GND | Masse commune |
+| Capteur de pulsations KY-039 HS | Signal (OUT) | A0 | Lecture analogique du pouls |
+| LED | Anode (+) | D13 | LED s’allume à chaque battement détecté |
+| LED | Cathode (–) | GND (via résistance ~380 Ω) | Résistance de protection |
+| Bouton poussoir | Borne 1 | D10 | Détection appui bouton |
+| Bouton poussoir | Borne 2 | GND | Utilisation de INPUT_PULLUP |
+| Haut-parleur / Buzzer GT520 | S | D7 | Sortie sonore (tone) |
+| Haut-parleur / Buzzer GT520 | VCC | 5V | Alimentation du buzzer |
+| Haut-parleur / Buzzer GT520 | GND | GND | Masse |
+| Breadboard | Rail + | 5V | Distribution alimentation |
+| Breadboard | Rail – | GND | Masse commune |
+
+## Schéma électrique
+
+![Circuit Arduino_final_final](https://github.com/user-attachments/assets/e1ccb791-e200-4dda-89fb-e934761161d1)
