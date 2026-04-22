@@ -62,6 +62,6 @@ Avant toute manipulation :
 
 ## 🧾 Schéma explicatif de branchement
 
-![Schéma de branchement](AJOUTER_SCHEMA_WOKWI_ICI)
+<img width="881" height="513" alt="circuit" src="https://github.com/aiolah/HomeTrainer-Game/blob/main/images/branchement.jpeg" />
 
 > Ce schéma permet d'identifier rapidement les connexions entre l'Arduino et les capteurs.
