@@ -27,16 +27,22 @@ Le système se lance en musique avec le son d'une ouverture de coffre dans les j
 <img width="1150" height="338" alt="Topic StopMeasure (1)" src="https://github.com/user-attachments/assets/b3c824c7-0229-43e0-be28-15768081b531" />
 
 ## Prérequis
+* Vous devez posséder un HomeTrainer (vélo d’entraînement)
+* Vous devez installer l’application Bfree ainsi que son environnement TypeScript pour récupérer les valeurs de vitesse du HomeTrainer
+* Vous devez installer/créer une application qui vous permettra de récupérer en webSocket les valeurs des différents capteurs
+* Vous devez posséder un Raspberry Pi pour héberger les services nécessaires au projet (MQTT & Node-RED)
 * Vous devez être familiarisé avec ESP32 / Arduino – notamment la programmation de base et la configuration des broches à l’aide des fiches techniques des composants.
 * Vous devez avoir une carte ESP32 correctement configurée dans l’IDE Arduino ou l'IDE VisualStudioCode (via PlatformIO) et être capable de compiler et téléverser le firmware.
 * Vous devez disposer d’un réseau WiFi fonctionnel pour connecter l’ESP32 à Internet.
 * Vous devez savoir utiliser des composants électroniques de base : capteur de pulsations KY039HS, bouton poussoir, LEDs (avec la résistance adéquate) et le haut-parleur GT520.
 * Vous devez comprendre ce qu’est le protocole MQTT et le fonctionnement du modèle publication/abonnement.
-* Vous devez avoir accès à un broker MQTT (public ou local) pour l’échange des données.
-* Vous devez avoir Node-RED installé sur un serveur ou un Raspberry Pi afin de traiter, visualiser et afficher les données de fréquence cardiaque sur un tableau de bord.
+* Comprendre le fonctionnement des WebSockets pour la communication en temps réel entre le serveur et les interfaces clientes
+* Vous devez avoir accès à un broker MQTT local (Mosquitto sur Raspberry Pi) pour l’échange des données.
+* Vous devez avoir Node-RED installé sur un Raspberry Pi afin de traiter, visualiser et afficher les données de fréquence cardiaque sur un tableau de bord.
 * Des connaissances de base en IoT (objets connectés) sont recommandées.
 
-- [Installer Node-RED](https://nodered.org/docs/getting-started/local)
+- [Installer Node-RED sur le Raspberry Pi](https://randomnerdtutorials.com/install-node-red-raspberry-pi/)
+- [Installer Mosquitto sur le Raspberry Pi](https://randomnerdtutorials.com/how-to-install-mosquitto-broker-on-raspberry-pi/)
 - Librairie à inclure dans PlatformIO : PubSubClient
 ## Les composants nécessaires
 
