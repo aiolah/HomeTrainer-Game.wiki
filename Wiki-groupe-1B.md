@@ -7,7 +7,9 @@ L’application Bfree est utilisée pour récupérer les données de vitesse du 
 
 Le dispositif s’inscrit dans une approche ludique inspirée de l’univers du jeu vidéo. Au démarrage, une séquence sonore emblématique issue de The Legend of Zelda accompagne l’utilisateur. Un bouton physique permet de lancer la mesure, tandis qu’une LED et un buzzer fournissent un retour immédiat lors de la détection des battements cardiaques.
 
-Enfin, en fonction de la fréquence cardiaque moyenne calculée, le système déclenche automatiquement différentes mélodies inspirées de Star Wars
+Le jeu reçoit via des websockets la vitesse du HomeTrainer et avance sur l'écran. Le rythme cardiaque s'affiche également à l'écran et un coeur s'anime à chaque battement détecté. Dans l'interface, le joueur avance sous forme d'un vélo vu de haut. Il peut, en tournant le guidon, récupérer des bonus sous forme de pièces. Un son est joué à chaque fois qu'il récolte une pièce. Il gagne également un bonus. Des obstacles se trouvent également sur la route du joueur comme des rochers ou des piétons. Si le joueur les percutent, il perd des points.
+
+Enfin, en fonction de la fréquence cardiaque moyenne calculée, le système déclenche automatiquement différentes mélodies inspirées de Star Wars.
 
 <br>
 <img width="867" height="663" alt="Photo Iot" src="https://github.com/user-attachments/assets/678c8fa8-03c1-4f8f-967a-95ad4ddc34b8" />
