@@ -1,1 +1,1 @@
-<img width="4192" height="2552" alt="image" src="https://github.com/user-attachments/assets/fc69bb19-746a-4105-88f7-b44da2c2f0b7" />
+<img width="1028" height="618" alt="Architecture drawio" src="https://github.com/user-attachments/assets/c5ddebd8-552f-49ea-88b6-ff972662b8a1" />
