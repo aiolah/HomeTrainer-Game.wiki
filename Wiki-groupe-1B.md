@@ -104,8 +104,34 @@ Voici la liste des composants nécessaire au projet :
 
 ### Jeu en JS
 
-## Réflexions, critiques et pistes d’amélioration
+## Intégration dans le projet global et perspectives d’amélioration
 
-Nous aurions pu optimiser les websockets en regroupant tous les websockets en un seul. Toutes les données reçues par le Raspberry Pi auraient ainsi été envoyées en une seule fois via un seul noeud. Cela aurait permis à l'application du jeu en JS de n'être connectée qu'à un seul websocket et d'actualiser les valeurs reçues dans l'interface en une seule fonction.
+Notre montage s’intègre dans un projet plus global de Home Trainer orienté vers la rééducation de cyclistes ayant subi un accident. L’objectif est de proposer un suivi en temps réel de l’effort du patient à travers la mesure de la fréquence cardiaque et de la vitesse, tout en rendant l’expérience plus engageante grâce à des retours visuels et sonores.
 
-Le brocker MQTT Mosquitto aurait directement pu être remplacé par des websockets de l'application Bfree vers le jeu en JS. Mais dans ce cas, nous aurions perdu le dashboard Node-Red.
+Le système repose sur une architecture connectée utilisant un Raspberry Pi, un broker MQTT tel que Mosquitto et Node-RED pour le traitement et la visualisation des données. Cette approche permet une intégration relativement simple dans un environnement IoT plus large.
+
+Cependant, certaines adaptations seraient nécessaires pour une utilisation réelle en contexte de rééducation. Tout d’abord, la fixation du capteur de pouls doit être améliorée. En l’état, la mesure manque de fiabilité lorsque le capteur est mal positionné sur le doigt. Une solution mécanique plus stable (pince, gant ou capteur intégré) permettrait d’obtenir des données plus précises et exploitables.
+
+Par ailleurs, il serait pertinent d’augmenter ou de mieux contrôler la résistance du Home Trainer afin d’adapter l’effort aux capacités du patient. Cela permettrait un suivi plus personnalisé et progressif dans le cadre d’un programme de rééducation.
+
+---
+
+## Ouvertures et évolutions possibles
+
+Plusieurs pistes d’amélioration peuvent être envisagées afin d’enrichir le système :
+
+- Le développement d’une interface web personnalisée utilisant des WebSockets permettrait un affichage en temps réel plus flexible et ergonomique que celui proposé par défaut dans Node-RED.  
+- L’ajout de systèmes de gestion de profils utilisateurs (par exemple via RFID) offrirait une personnalisation avancée des sessions. Les paramètres comme les seuils de fréquence cardiaque pourraient être adaptés en fonction de l’âge, du niveau sportif ou des objectifs de rééducation.  
+- Il serait également possible de personnaliser davantage l’expérience utilisateur, notamment en permettant le choix des retours sonores (musique en cas de réussite ou d’échec).
+
+---
+
+## Critiques et limites du système
+
+Malgré son bon fonctionnement global, le système présente certaines limites.
+
+Le capteur de pulsations constitue un point critique : les mesures obtenues ne sont pas toujours fiables, avec des valeurs parfois aberrantes (200 à 500 BPM). Il apparaît que les données se stabilisent uniquement après une durée de mesure relativement longue (environ une minute), ce qui limite la réactivité du système.
+
+D’un point de vue logiciel, la gestion du temps aurait pu être optimisée. Actuellement, celle-ci repose sur un nœud d’injection dans Node-RED. Une approche plus cohérente aurait consisté à gérer le chronomètre directement côté microcontrôleur (Arduino/ESP32), puis à publier le temps écoulé via MQTT. Cela aurait permis de centraliser la logique métier côté acquisition et de simplifier le traitement dans Node-RED.
+
+Enfin, bien que l’utilisation de MQTT avec Mosquitto apporte modularité et robustesse, certaines optimisations restent possibles, notamment dans la structuration des flux de données ou dans la réduction du nombre de connexions WebSockets côté client.
