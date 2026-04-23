@@ -9,7 +9,6 @@ Page principale qui décrit le projet global.
   - [Première étape : HomeTrainer](#première-étape--hometrainer)
   - [Deuxième étape : Installation de l'application Bfree](#deuxième-étape--installation-de-lapplication-bfree)
   - [Troisième étape : Configuration du Raspberry Pi](#troisième-étape--configuration-du-raspberry-pi)
-  - [Troisième étape : Configuration du Raspberry Pi](#troisième-étape--configuration-du-raspberrypi)
   - [Quatrième étape : Installation du jeu](#quatrième-étape--installation-du-jeu)
   - [Cinquième étape : Préparer l'Arduino principal](#cinquième-étape--préparer-larduino-principal)
   - [Sixième étape : Configurer plusieurs Arduino](#sixième-étape--configurer-plusieurs-arduino)
