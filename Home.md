@@ -8,6 +8,6 @@ Bienvenue sur le wiki du projet Home Trainer !
 - [Partie 1 : commune au groupe de projet Home trainer](Partie-1-:-commune-au-groupe-de-projet-Home-trainer)
 
 ### Partie 2 — Par sous-groupe
-- [Wiki groupe 1A](Wiki-groupe-1A)
-- [Wiki groupe 1B](Wiki-groupe-1B)
-- [Wiki groupe 1C](Wiki-groupe-1C)
+- [Wiki groupe 2A](Wiki-groupe-2A)
+- [Wiki groupe 2B](Wiki-groupe-2B)
+- [Wiki groupe 2C](Wiki-groupe-2C)
