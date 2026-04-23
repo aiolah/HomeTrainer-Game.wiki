@@ -14,6 +14,8 @@ Enfin, en fonction de la fréquence cardiaque moyenne calculée, le système dé
 <br>
 <img width="867" height="663" alt="Photo Iot" src="https://github.com/user-attachments/assets/678c8fa8-03c1-4f8f-967a-95ad4ddc34b8" />
 <br>
+<img width="1270" height="617" alt="jeu_js_cropped" src="https://github.com/user-attachments/assets/89d95317-827e-4083-bca9-eddd72effdb0" />
+<br>
 
 ## Diagrammes du projet
 
