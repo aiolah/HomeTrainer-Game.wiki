@@ -55,5 +55,6 @@ Avant toute manipulation :
 ## 🧾 Schéma explicatif de branchement
 
 <img width="881" height="513" alt="circuit" src="https://github.com/aiolah/HomeTrainer-Game/blob/main/images/branchement.jpeg" />
+<img width="881" height="513" alt="circuit" src="https://github.com/aiolah/HomeTrainer-Game/blob/main/images/branchement.png" />
 
 > Ce schéma permet d'identifier rapidement les connexions entre l'Arduino et les capteurs.
