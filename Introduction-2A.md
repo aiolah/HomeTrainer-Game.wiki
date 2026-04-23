@@ -1,7 +1,5 @@
 # Introduction
 
-![Photo du prototype](LIEN_VERS_TA_PHOTO)
-
 Dans ce wiki, nous présentons le système de contrôle du guidon et de monitoring 
 physiologique développé dans le cadre du projet **Home Trainer Connecté** en 4ᵉ 
 année du cycle ingénieur à l'ISIS.
@@ -44,3 +42,6 @@ Il met en évidence la capacité à :
 
 - traduire un geste physique (braquage du guidon) en commande numérique dans un jeu
 - surveiller l'effort du cycliste et adapter le retour sonore en conséquence
+
+<img width="900" height="300" alt="nodered" src="https://github.com/user-attachments/assets/7fa6eed0-9cf6-4b7f-a4ed-f4c833dc7c07" />
+<img width="900" height="300" alt="nodered2" src="https://github.com/user-attachments/assets/0c540f63-5f36-450f-8915-f1e493ad7c10" />
