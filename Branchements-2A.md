@@ -52,7 +52,7 @@ Avant toute manipulation :
   **MPU-6050 → MAX30102 → Bouton → LED → Buzzer**
 - Tester entre chaque ajout via le **Serial Monitor**
 
-## 🧾 Schéma explicatif de branchement
+## Schéma explicatif de branchement
 
 <img width="881" height="513" alt="circuit" src="https://github.com/aiolah/HomeTrainer-Game/blob/main/images/branchement.jpeg" />
 <img width="881" height="513" alt="circuit" src="https://github.com/aiolah/HomeTrainer-Game/blob/main/images/branchement.png" />
