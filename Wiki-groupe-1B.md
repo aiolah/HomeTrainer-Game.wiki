@@ -1,7 +1,13 @@
 ## Introduction
-Ce projet repose sur un module basé sur Arduino/ESP32 capable de mesurer le rythme cardiaque en temps réel à l’aide d’un capteur de pulsations. Les données collectées sont transmises via le protocole MQTT vers un broker distant, permettant leur exploitation dans Node-RED et son dashboard web pour le suivi en temps réel.
+Ce projet consiste en la conception d’un système IoT interactif basé sur une carte microcontrôleur Arduino/ESP32, capable de mesurer le rythme cardiaque en temps réel à l’aide d’un capteur de pulsations. En parallèle, un Home Trainer permet de récupérer des données de vitesse.
 
-Le système se lance en musique avec le son d'une ouverture de coffre dans les jeux The Legend of Zelda. Le système intègre également un bouton physique pour lancer la prise de mesure, ainsi qu’un buzzer et une LED pour fournir un retour immédiat à l’utilisateur. En fonction de la fréquence cardiaque moyenne reçue, le module déclenche automatiquement des mélodies emblématiques (thèmes de Star Wars), offrant une interaction ludique et immersive.
+Les données collectées (fréquence cardiaque et vitesse) sont transmises via le protocole MQTT à un broker hébergé sur un Raspberry Pi. Elles sont ensuite traitées et visualisées dans Node-RED, permettant un suivi en temps réel grâce à un tableau de bord interactif.
+
+L’application Bfree est utilisée pour récupérer les données de vitesse du Home Trainer et les intégrer au système. Une application de jeu développée en JavaScript exploite ensuite ces données via des WebSockets afin de proposer une interaction dynamique et en temps réel avec l’utilisateur.
+
+Le dispositif s’inscrit dans une approche ludique inspirée de l’univers du jeu vidéo. Au démarrage, une séquence sonore emblématique issue de The Legend of Zelda accompagne l’utilisateur. Un bouton physique permet de lancer la mesure, tandis qu’une LED et un buzzer fournissent un retour immédiat lors de la détection des battements cardiaques.
+
+Enfin, en fonction de la fréquence cardiaque moyenne calculée, le système déclenche automatiquement différentes mélodies inspirées de Star Wars
 
 <br>
 <img width="867" height="663" alt="Photo Iot" src="https://github.com/user-attachments/assets/678c8fa8-03c1-4f8f-967a-95ad4ddc34b8" />
