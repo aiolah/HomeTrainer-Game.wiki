@@ -44,4 +44,4 @@ Il met en évidence la capacité à :
 - surveiller l'effort du cycliste et adapter le retour sonore en conséquence
 
 <img width="900" height="300" alt="nodered" src="https://github.com/aiolah/HomeTrainer-Game/blob/main/images/node-red.jpeg" />
-<img width="900" height="300" alt="nodered2" src="https://github.com/user-attachments/assets/0c540f63-5f36-450f-8915-f1e493ad7c10" />
+<img width="900" height="300" alt="nodered2" src="https://github.com/aiolah/HomeTrainer-Game/blob/main/images/homeTrainer.jpeg" />
