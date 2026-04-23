@@ -79,7 +79,7 @@ Sur un second PC :
 3. Lancer un Ride sur l'application Bfree
 4. Pédaler avec le HomeTrainer
 5. Le vélo doit avancer dans le jeu
-6. Récupérer le plus de bonus possibles et éviter les obstacles
+6. Récupérer le plus de bonus possibles et éviter les obstacles<br>
 6 bis. Dans le même temps, un coéquipier doit réaliser un parcours pour que tous les Arduino préalablement positionnés détectent son téléphone.
 7. La séance est finie !
 
