@@ -23,8 +23,11 @@ Ce projet repose sur une architecture évolutive développée en trois phases su
 
 ### Capteurs physiologiques
 
-- **MAX30102 (Oxymètre)** 
- — mesure la fréquence cardiaque par LEDs infrarouges, la saturation en oxygène (SpO2) et la température corporelle
+- **MPU-6050 (Gyroscope / Accéléromètre)**  
+  — mesure l'angle de braquage du guidon par intégration de la vitesse angulaire
+
+- **MAX30102 (Oxymètre)**  
+  — mesure la fréquence cardiaque par LEDs infrarouges, la saturation en oxygène (SpO2) et la température corporelle
 ---
 
 ## Matériel requis
