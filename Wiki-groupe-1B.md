@@ -110,7 +110,7 @@ Le code de l'Arduino principal permet de jouer des mélodies (Star Wars et Zelda
 
 ### Jeu en JS
 
-Le jeu développé en Javascript est construit sur un canvas. Le vélo, les pièces et les obstacles sont dessinés au fur et à mesure du jeu.
+Le jeu développé en Javascript est construit sur un canvas. Le vélo, les pièces et les obstacles sont dessinés au fur et à mesure du jeu. Un son est joué lorsqu'une pièce est ramassée, quand un obstacle est percuté et quand une salle est détectée par le coéquipier.
 
 #### Websockets
 
@@ -182,6 +182,53 @@ setTimeout(() => {
   0% { transform: scale(1); }
   50% { transform: scale(1.3); }
   100% { transform: scale(1); }
+}
+```
+
+#### Détection des salles
+
+Un code a également été développé lors de la détection d'un téléphone par un des Arduino positionné dans les salles. Le défi était de ne détecter une salle qu'une seule fois.
+
+```js
+// Chargement de la page
+let timeOutSalle101 = false;
+let timeOutSalle107 = false;
+let timeOutSalleB012 = false;
+
+let mapSalles = new Map();
+mapSalles.set("101", timeOutSalle101);
+mapSalles.set("107", timeOutSalle107);
+mapSalles.set("B012", timeOutSalleB012);
+
+// Dans websocket
+let rooms = data.rooms
+console.log(rooms);
+
+for(let room of rooms)
+{
+  // Salle validée car téléphone suffisamment proche de l'Arduino
+  if(room.present && room.status == "Validé ✅" && room.rssi > -40)
+  {
+    let roomName = room.room;
+    let timeOutRoomDetected = mapSalles.get(roomName);
+    console.log(roomName + " timeout = " + timeOutRoomDetected);
+
+    // Si la salle n'a  pas déjà été détectée, on l'affiche
+    if(!timeOutRoomDetected)
+    {
+      // On définit la salle comme étant détectée pour qu'elle ne puisse être détectée qu'une seule fois
+      console.log("Salle " + roomName + " détectée !!!!");
+      timeOutRoomDetected = true;
+      mapSalles.set(roomName, timeOutRoomDetected);
+
+      // Affichage du nom de la salle détectée dans le DOM
+      addFloatingText(`Salle ${roomName} détectée ! +100`, "turquoise");
+      // Son de cloche
+      doorBellSound.play();
+      // Augmentation du score
+      score += 100;
+    }
+  }
 }
 ```
 
