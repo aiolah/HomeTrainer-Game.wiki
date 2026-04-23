@@ -5,5 +5,3 @@
 - [Wiki groupe 2A](Wiki-groupe-2A)
 
 - [Wiki groupe 2C](Wiki-groupe-2C)
-
-- [Wiki groupe 2D](Wiki-groupe-2D)
