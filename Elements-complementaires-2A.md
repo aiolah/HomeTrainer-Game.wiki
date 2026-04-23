@@ -9,9 +9,6 @@ suivre en temps réel les paramètres physiologiques du cycliste pendant l'entra
 Les données de **BPM, SpO₂ et température** sont envoyées au dashboard Node-RED et 
 au jeu vidéo pour visualiser l'effort du cycliste, tandis que **l'angle du guidon** 
 pilote la direction du vélo virtuel en temps réel.
-
----
-
 ## Phase de couplage avec les Groupes 2-B et 2-C
 
 Une phase d'intégration a été réalisée pour assembler les trois sous-projets en un 
@@ -45,8 +42,6 @@ qui affiche en temps réel :
 - le statut de chaque borne
 - la force du signal RSSI
 
----
-
 ## Ouverture
 
 Plusieurs améliorations sont envisageables
@@ -65,8 +60,6 @@ l'utilisation du Home Trainer. Cette fonctionnalité pourrait servir à :
   - conserver un historique des performances par utilisateur
 
 - **Améliorer le retour lors de la détection d'une salle** une notification push sur smartphone ou un bip sonore sur l'Arduino de la borne permettrait de confirmer le passage sans avoir à regarder l'écran du jeu.
-
----
 
 ## Critique
 
