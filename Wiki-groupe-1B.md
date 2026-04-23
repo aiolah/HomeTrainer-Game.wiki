@@ -102,9 +102,57 @@ Voici la liste des composants nécessaire au projet :
 
 ### Application Bfree
 
+Notre application Bfree reprend le code source de [la démo officielle](https://bfree.vercel.app/) et comporte quelques modifications fournies par notre cher professeur.
+
 ### Code Arduino
 
+Le code de l'Arduino principal permet de jouer des mélodies (Star Wars et Zelda), détecter quand le bouton du circuit est pressé en gérant les rebonds, récupérer le pouls depuis le capteur et le publier via MQTT.
+
 ### Jeu en JS
+
+Le jeu développé en Javascript est construit sur un canvas. Le vélo, les pièces et les obstacles sont dessinés au fur et à mesure du jeu.<br>
+6 connexions websockets sont ouvertes au chargement du script. Les websockets permettent de récupérer les valeurs de la vitesse, du pouls, de la SpO2, de l'angle du guidon du HomeTrainer, de la température et des salles détectées.
+
+Chaque websocket est configuré et géré de cette façon :
+
+```js
+// Connexion au websocket
+const ws = new WebSocket("ws://192.168.0.227:1880/ws/speed");
+ws.onopen = function () {
+  console.log("Connecté au WebSocket pour la vitesse");
+};
+// Détection des messages
+ws.onmessage = function (event) {
+  console.log("Message WebSocket reçu:", event.data);
+  // Affichage de la valeur reçue dans le DOM
+  try {
+    const data = JSON.parse(event.data);
+    if (data.speed !== undefined) {
+      speedInput.value = data.speed;
+      console.log("Vitesse mise à jour à:", data.speed);
+    } else {
+      console.warn("Message sans champ 'speed':", data);
+    }
+  } catch (e) {
+    // Si ce n'est pas JSON, traiter comme valeur numérique directe
+    const speed = parseFloat(event.data);
+    if (!isNaN(speed)) {
+      speedInput.value = speed;
+      console.log("Vitesse mise à jour à (valeur directe):", speed);
+    } else {
+      console.error("Message non reconnu:", event.data);
+    }
+  }
+};
+// Gestion des erreurs
+ws.onerror = function (error) {
+  console.error("Erreur WebSocket:", error);
+};
+// Fermeture du websocket
+ws.onclose = function () {
+  console.log("Connexion WebSocket fermée");
+};
+```
 
 ## Intégration dans le projet global et perspectives d’amélioration
 
