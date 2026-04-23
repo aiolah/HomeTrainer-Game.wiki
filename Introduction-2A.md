@@ -26,7 +26,6 @@ redistribue via **WebSocket** vers le jeu vidéo, permettant :
 
 - un pilotage en temps réel du vélo virtuel par le guidon physique
 - une visualisation instantanée des données physiologiques dans le jeu
-- un retour sonore adaptatif selon la fréquence cardiaque mesurée
 
 ---
 
@@ -41,7 +40,7 @@ Ce projet illustre plusieurs notions majeures de l'**Internet des Objets (IoT)**
 Il met en évidence la capacité à :
 
 - traduire un geste physique (braquage du guidon) en commande numérique dans un jeu
-- surveiller l'effort du cycliste et adapter le retour sonore en conséquence
+- surveiller l'effort du cycliste 
 
 <img width="900" height="300" alt="nodered" src="https://github.com/aiolah/HomeTrainer-Game/blob/main/images/node-red.jpeg" />
 <img width="900" height="300" alt="nodered2" src="https://github.com/aiolah/HomeTrainer-Game/blob/main/images/homeTrainer.jpeg" />
