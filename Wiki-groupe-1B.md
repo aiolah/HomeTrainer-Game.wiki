@@ -110,7 +110,10 @@ Le code de l'Arduino principal permet de jouer des mélodies (Star Wars et Zelda
 
 ### Jeu en JS
 
-Le jeu développé en Javascript est construit sur un canvas. Le vélo, les pièces et les obstacles sont dessinés au fur et à mesure du jeu.<br>
+Le jeu développé en Javascript est construit sur un canvas. Le vélo, les pièces et les obstacles sont dessinés au fur et à mesure du jeu.
+
+#### Websockets
+
 6 connexions websockets sont ouvertes au chargement du script. Les websockets permettent de récupérer les valeurs de la vitesse, du pouls, de la SpO2, de l'angle du guidon du HomeTrainer, de la température et des salles détectées.
 
 Chaque websocket est configuré et géré de cette façon :
@@ -152,6 +155,34 @@ ws.onerror = function (error) {
 ws.onclose = function () {
   console.log("Connexion WebSocket fermée");
 };
+```
+
+#### Animation coeur
+
+Un code spécifique a été développé pour ajouter une animation sur le coeur ❤️ quand on reçoit une valeur BPM. Une classe CSS est ajoutée dès que l'on reçoit la valeur. Le coeur s'agrandit puis rétrécit. La classe CSS est supprimée au bout de 600 ms, ce qui correspond à la durée de l'animation. Ainsi, le coeur ne s'anime qu'une seule fois et non en continu.
+
+```js
+// --- Code JS
+// Ajout de la classe pour déclencher l'animation
+heart.classList.add("heart-animation");
+
+// Suppression de la classe dès que l'animation est terminée
+setTimeout(() => {
+    heart.classList.remove("heart-animation");
+}, 600);
+```
+
+```css
+/* -- Code CSS */
+.heart-animation {
+  animation: pulse 0.6s ease infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.3); }
+  100% { transform: scale(1); }
+}
 ```
 
 ## Intégration dans le projet global et perspectives d’amélioration
