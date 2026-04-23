@@ -10,20 +10,46 @@ Les données de **BPM, SpO₂ et température** sont envoyées au dashboard Node
 au jeu vidéo pour visualiser l'effort du cycliste, tandis que **l'angle du guidon** 
 pilote la direction du vélo virtuel en temps réel.
 
-Pour une intégration encore plus complète, le système devra être adapté pour :
-- s'interfacer avec les données du Home Trainer (vitesse, puissance) fournies 
-par le **Groupe 2B**
-- synchroniser les mesures physiologiques avec le jeu vidéo
+---
+
+## Phase de couplage avec les Groupes 2-B et 2-C
+
+Une phase d'intégration a été réalisée pour assembler les trois sous-projets en un 
+système cohérent. Le flow Node-RED du **Groupe 2-A** a été enrichi pour accueillir 
+les données des deux autres groupes.
+
+### Intégration avec le Groupe 2-B
+
+Le topic `homeTrainerCastres3/speed` publié par le **Home Trainer Tacx** est reçu 
+dans notre flow et retransmis via WebSocket (`/ws/speed`) vers le jeu vidéo.
+
+C'est ainsi que la **vitesse de pédalage réelle** du cycliste fait avancer le vélo 
+dans le jeu, en complément de notre angle de guidon.
+
+### Intégration avec le Groupe 2-C
+
+Le Groupe 2-C a développé un système de **bornes BLE** (Arduino avec `ArduinoBLE`) 
+qui scannent en continu les beacons Bluetooth à proximité et publient leur RSSI sur 
+MQTT (`isisChallenge/borne/`).
+
+Notre flow Node-RED reçoit ces signaux, compare les RSSI des trois salles 
+(**101, 107, B012**) et détermine la salle où se trouve le cycliste.
+
+Quand une salle est détectée avec un signal suffisamment fort, le jeu :
+- affiche un **message flottant**
+- attribue **+100 points** au score du joueur
+
+Le tout est affiché dans un dashboard Node-RED dédié appelé **"Relais en duo"**, 
+qui affiche en temps réel :
+- la salle détectée
+- le statut de chaque borne
+- la force du signal RSSI
 
 ---
 
 ## Ouverture
 
-Plusieurs améliorations sont envisageables :
-
-- **Corriger le drift du gyroscope** en fusionnant les données du gyroscope et de 
-l'accéléromètre via un **filtre complémentaire** ou un **filtre de Madgwick**, pour 
-obtenir un angle absolu stable sans dérive au fil du temps.
+Plusieurs améliorations sont envisageables
 
 - **Améliorer la mesure physiologique** en fixant le MAX30102 dans un support de doigt 
 rigide, afin de réduire l'impact des vibrations du vélo sur la qualité du signal PPG.
@@ -38,9 +64,7 @@ l'utilisation du Home Trainer. Cette fonctionnalité pourrait servir à :
   - charger automatiquement des seuils d'alerte BPM personnalisés
   - conserver un historique des performances par utilisateur
 
-- **Centraliser toutes ces fonctionnalités** dans une application mobile permettant 
-de suivre les paramètres physiologiques, recevoir des alertes et piloter le jeu 
-depuis un smartphone.
+- **Améliorer le retour lors de la détection d'une salle** une notification push sur smartphone ou un bip sonore sur l'Arduino de la borne permettrait de confirmer le passage sans avoir à regarder l'écran du jeu.
 
 ---
 
@@ -59,7 +83,3 @@ des valeurs instables.
 - **IP codée en dur** — L'adresse IP est codée dans le firmware Arduino et dans le jeu 
 JavaScript. Sur un réseau différent, il faut recompiler le firmware et modifier 
 manuellement les fichiers, ce qui rend le déploiement peu flexible.
-
-- **Latence réseau** — Le chemin Arduino → WiFi → Mosquitto → Node-RED → WebSocket → 
-Jeu peut atteindre **50 à 150 ms**, ce qui est perceptible dans la réactivité de la 
-direction du vélo virtuel.
