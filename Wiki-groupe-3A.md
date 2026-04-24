@@ -84,7 +84,7 @@ Ce projet repose sur une architecture évolutive développée en trois phases su
 | Composant              | Fonction    |
 |------------------------|--------------------|
 | Arduino Uno R4 WiFi    | Microcontrôleur WiFi intégré |
-| MAX30101 Oxymètre      | Mesure rythme cardiaque |
+| MAX30102 Oxymètre      | Mesure rythme cardiaque |
 | MPU6050                | Gyroscope + accéléromètre |
 | Breadboard 830 points  | Support de prototypage |
 | Câbles Dupont M-M      | Connexions sur breadboard |
