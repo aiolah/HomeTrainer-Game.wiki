@@ -5,7 +5,7 @@
 <li>🚴 Un <strong>pédaleur</strong> sur un home trainer fixe, dont les constantes vitales sont monitorées en temps réel</li>
 <li>🏃 Un <strong>coureur</strong> qui effectue un parcours physique dans le bâtiment ISIS, détecté checkpoint par checkpoint grâce au <strong>RSSI BLE</strong></li>
 </ul>
-<p>Le Groupe C est responsable de la brique <strong>Asset Tracking</strong> : détecter la position du coureur dans le bâtiment en mesurant la force du signal Bluetooth (RSSI) entre un badge BLE et des bornes Arduino fixes, puis transmettre ces données via MQTT vers un dashboard Node-RED hébergé sur Raspberry Pi.</p>
+<p>Le Groupe C est responsable de la brique <strong>Asset Tracking</strong> : détecter la position du coureur dans le bâtiment en mesurant la force du signal Bluetooth (RSSI) entre un périphérique BLE et des bornes Arduino fixes, puis transmettre ces données via MQTT vers un dashboard Node-RED hébergé sur Raspberry Pi.</p>
 <img width="869" height="464" alt="Capture d’écran, le 2026-04-24 à 08 57 54" src="https://github.com/user-attachments/assets/34e67b2c-4d6d-4379-935b-e24b73184407" />
 <hr>
 <h2>Aperçu du projet (Project Overview)</h2>
