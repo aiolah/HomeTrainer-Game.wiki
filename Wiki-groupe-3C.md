@@ -1,6 +1,4 @@
-<html><head></head><body><h1>GROUPE 3C - Élan Santé</h1>
 <h2>Asset Tracking par RSSI BLE - Relais en Duo</h2>
-<hr>
 <h2>Introduction</h2>
 <p><strong>Élan Santé</strong> est un système IoT gamifié conçu dans un contexte de <strong>rééducation physique</strong>. Il met en scène un relais entre deux participants :</p>
 <ul>
@@ -24,16 +22,56 @@ Les bornes sont branchées sur secteur via une prise murale et un câble USB, et
 
 <h3>Flow Node-RED</h3>
 <img width="1408" height="454" alt="image" src="https://github.com/user-attachments/assets/ebf4fec8-7b3a-4a1a-ad93-a9c2bac306ad" />
-<p>Le flow Node-RED est composé des éléments suivants :</p>
-<ul>
-<li><strong>MQTT in</strong> : reçoit les messages des bornes Arduino sur les topics <code>isisChallenge/borne/B019</code> et <code>isisChallenge/borne/101</code></li>
-<li><strong>Inject (Init / Reset)</strong> : initialise ou remet à zéro l'état du dashboard au démarrage</li>
-<li><strong>Function "Comparer RSSI et décider la salle"</strong> : compare les RSSI reçus et détermine dans quelle salle se trouve le coureur</li>
-<li><strong>Debug "Messages bruts Arduino"</strong> : affiche les messages bruts pour le débogage</li>
-<li><strong>Function "JSON string pour WS"</strong> : formate les données en JSON pour l'envoi WebSocket</li>
-<li><strong>WebSocket OUT</strong> : envoie les données en temps réel au dashboard HTML</li>
-<li><strong>WebSocket IN + Function "Envoyer état au nouveau client"</strong> : renvoie l'état courant à tout nouveau client qui se connecte</li>
-</ul>
+
+Le flow reçoit les RSSI des 3 bornes via MQTT, compare les valeurs pour déterminer dans quelle salle se trouve le coureur, puis envoie le résultat au dashboard via WebSocket.
+ 
+| Nœud | Rôle |
+|---|---|
+| **Init / Reset** | Initialise ou remet à zéro l'état au démarrage |
+| **Messages Arduino (MQTT)** | Reçoit les RSSI des 3 bornes en temps réel |
+| **Comparer RSSI et décider la salle** | Détermine la salle avec le signal le plus fort |
+| **Messages bruts / Etat envoyé** | Nœuds debug pour vérifier les données |
+| **JSON string pour WS** | Formate les données en JSON pour le dashboard |
+| **Dashboard Relais en duo** | Affiche la présence et le RSSI par salle |
+| **WebSocket IN/OUT** | Envoie l'état en temps réel à tous les clients connectés |
+ 
+<img width="690" height="330" alt="Capture d’écran, le 2026-04-24 à 10 38 34" src="https://github.com/user-attachments/assets/898c89c9-df8f-4325-8eaf-17000432cdc3" />
+
+---
+## Explications du code
+ 
+Le code source complet est joint au rapport. Voici les deux points à bien comprendre avant de le réutiliser.
+ 
+**1. Initialiser le WiFi avant le BLE**
+ 
+Sur l'Arduino R4, WiFi et BLE partagent la même puce radio. Il est impératif d'initialiser et de connecter complètement le WiFi et le MQTT avant de démarrer le BLE. La connexion MQTT agit naturellement comme délai de stabilisation.
+ 
+```cpp
+connectToWiFi();
+connectToMQTTBroker(); // connexion complète avant de toucher au BLE
+if (!BLE.begin()) { Serial.println("Erreur BLE !"); while (1); }
+BLE.scan();
+```
+ 
+**2. Publier le meilleur RSSI détecté**
+ 
+Plutôt que de prendre la première valeur venue, on parcourt tous les beacons visibles et on ne garde que le signal le plus fort. Si aucun beacon n'est détecté, on publie `-100` par convention.
+ 
+```cpp
+int bestRssi = -100;
+BLEDevice peripheral = BLE.available();
+while (peripheral) {
+  if (peripheral.localName().endsWith("Beacon"))
+    if (peripheral.rssi() > bestRssi)
+      bestRssi = peripheral.rssi();
+  peripheral = BLE.available();
+}
+mqtt_client.publish(mqtt_topic, String(bestRssi).c_str());
+```
+ 
+---
+ 
+C'est tout ce qu'il faut retenir. Le reste du code est standard et suit la structure habituelle Arduino + MQTT.
 
 ## Prérequis
  
@@ -49,7 +87,7 @@ Ce projet repose sur une infrastructure réseau **fournie et configurée par l'e
 | **Réseau commun** | Tous les appareils (Arduino, PC, téléphone) doivent être sur le **même réseau local** pour que MQTT fonctionne |
  
 > ⚠️ Sans cette infrastructure, les Arduino ne peuvent pas joindre le broker Mosquitto sur le Raspberry Pi.
- 
+
 ### Installation des outils
  
 | Outil | Lien |
@@ -105,3 +143,24 @@ Ce projet repose sur une infrastructure réseau **fournie et configurée par l'e
 | `PubSubClient` | Client MQTT pour publier le RSSI |
  
 ---
+## Critique
+
+* Le RSSI est instable par nature 
+
+Faire tourner WiFi et BLE simultanément sur l'Arduino R4 a été notre principal problème technique. La puce radio gère les deux protocoles mais pas sans contraintes. L'ordre d'initialisation est critique et des instabilités peuvent apparaître. Un ESP32 aurait été plus adapté : il gère nativement les deux protocoles en parallèle et est conçu pour ce type d'usage IoT.
+
+* Pas de retour pour le coureur
+
+Le coureur n'a aucun moyen de savoir si la borne l'a bien détecté. 
+
+* Dépendance totale à l'infrastructure de l'enseignant
+
+Sans le routeur et le switch fournis, le système ne fonctionne pas. Les Arduino ne peuvent pas joindre le Raspberry Pi si le réseau change.
+
+---
+## Ouverture
+
+* Ajouter une LED ou un buzzer sur chaque borne
+* Réduire la latence de détection
+* Conserver l'historique des sessions
+
