@@ -1,5 +1,5 @@
-Notre projet consiste à combiner un HomeTrainer à des capteurs médicaux et un jeu afin de permettre à des patients d'effectuer une rééducation ludique et sécurisée. Le patient peut être soutenu par un coéquipier qui a pour mission de trouver des balises.
-Ce projet comporte plusieurs composants différents : un HomeTrainer, plusieurs Arduino, un Raspberry Pi, un dashboard Node-Red et plusieurs applications web. Il utilise également la technologie BLE (Bluetooth Low Energy).
+Notre projet consiste à combiner un HomeTrainer à des capteurs médicaux et un jeu afin de permettre à des patients d'effectuer une rééducation ludique et sécurisée. Le patient peut être soutenu par un coéquipier qui a pour mission de trouver des balises.<br>
+Ce projet comporte plusieurs composants différents : un HomeTrainer, plusieurs Arduino, un Raspberry Pi, un dashboard Node-Red et plusieurs applications web. Il utilise également la technologie BLE (Bluetooth Low Energy).<br>
 Ce wiki présente le projet dans sa globalité ainsi que le travail réalisé par 3 groupes. Ces travaux ont ensuite été reliés en fin de projet afin de réaliser une démonstration complète et fonctionnelle.
 
 ## Liens importants
