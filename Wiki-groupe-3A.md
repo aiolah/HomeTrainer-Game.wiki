@@ -1,2 +1,1 @@
   - [Introduction](Introduction-2A)
-  - [Éléments complémentaires](Elements-complementaires-2A)
