@@ -5,7 +5,7 @@ physiologique développé dans le cadre du projet **Home Trainer Connecté** en 
 année du cycle ingénieur à l'ISIS.
 
 Nous sommes **Meriam BEN ALI**, **Eya REJEB** et **Neirouz ATTIA**, et ce sous-projet constitue la partie 
-**Groupe 2-A** du Home Trainer, dont l'objectif est d'instrumenter le guidon du vélo 
+**Groupe 3-A** du Home Trainer, dont l'objectif est d'instrumenter le guidon du vélo 
 pour piloter un jeu vidéo en temps réel.
 
 ---
