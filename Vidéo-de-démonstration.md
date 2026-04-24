@@ -1,1 +1,1 @@
-[Clique ici pour accéder à la démonstration ! ](https://youtu.be/Rg0O5Y-oVFU?si=pgNljIGtQTKe1vHW)
+[![Démonstration : Projet HomeTrainer](https://markdown-videos-api.jorgenkh.no/url?url=https%3A%2F%2Fyoutu.be%2FRg0O5Y-oVFU%3Fsi%3DpgNljIGtQTKe1vHW)](https://youtu.be/Rg0O5Y-oVFU?si=pgNljIGtQTKe1vHW)
