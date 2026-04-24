@@ -471,13 +471,13 @@ suivre en temps réel les paramètres physiologiques du cycliste pendant l'entra
 Les données de **BPM, SpO₂ et température** sont envoyées au dashboard Node-RED et 
 au jeu vidéo pour visualiser l'effort du cycliste, tandis que **l'angle du guidon** 
 pilote la direction du vélo virtuel en temps réel.
-## Phase de couplage avec les Groupes 2-B et 2-C
+## Phase de couplage avec les Groupes 3-B et 3-C
 
 Une phase d'intégration a été réalisée pour assembler les trois sous-projets en un 
-système cohérent. Le flow Node-RED du **Groupe 2-A** a été enrichi pour accueillir 
+système cohérent. Le flow Node-RED du **Groupe 3-A** a été enrichi pour accueillir 
 les données des deux autres groupes.
 
-### Intégration avec le Groupe 2-B
+### Intégration avec le Groupe 3-B
 
 Le topic `homeTrainerCastres3/speed` publié par le **Home Trainer Tacx** est reçu 
 dans notre flow et retransmis via WebSocket (`/ws/speed`) vers le jeu vidéo.
@@ -485,9 +485,9 @@ dans notre flow et retransmis via WebSocket (`/ws/speed`) vers le jeu vidéo.
 C'est ainsi que la **vitesse de pédalage réelle** du cycliste fait avancer le vélo 
 dans le jeu, en complément de notre angle de guidon.
 
-### Intégration avec le Groupe 2-C
+### Intégration avec le Groupe 3-C
 
-Le Groupe 2-C a développé un système de **bornes BLE** (Arduino avec `ArduinoBLE`) 
+Le Groupe 3-C a développé un système de **bornes BLE** (Arduino avec `ArduinoBLE`) 
 qui scannent en continu les beacons Bluetooth à proximité et publient leur RSSI sur 
 MQTT (`isisChallenge/borne/`).
 
