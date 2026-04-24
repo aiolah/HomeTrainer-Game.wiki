@@ -4,6 +4,6 @@
 
 - [Wiki groupe 1B](Wiki-groupe-1B)
 
-- [Wiki groupe 2A](Wiki-groupe-2A)
+- [Wiki groupe 3A](Wiki-groupe-3A)
 
 - [Wiki groupe 3C](Wiki-groupe-3C)
