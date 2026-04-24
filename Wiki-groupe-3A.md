@@ -1,5 +1,4 @@
   - [Introduction](Introduction-2A)
-  - [Les branchements](Branchements-2A)
   - [Schéma Node RED](Schema-Node-RED-2A)
   - [Explication du code](Explication-code-2A)
   - [Éléments complémentaires](Elements-complementaires-2A)
