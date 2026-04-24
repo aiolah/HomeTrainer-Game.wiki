@@ -9,5 +9,5 @@ Bienvenue sur le wiki du projet Home Trainer !
 
 ### Partie 2 — Par sous-groupe
 - [Wiki groupe 3A](Wiki-groupe-3A)
-- [Wiki groupe 3B](Wiki-groupe-3B)
+- [Wiki groupe 2B](Wiki-groupe-2B)
 - [Wiki groupe 3C](Wiki-groupe-3C)
