@@ -513,9 +513,9 @@ Plusieurs améliorations sont envisageables pour faire évoluer le système :
 - Communication BLE pour le contrôle de direction — Remplacer le WiFi/MQTT par du BLE natif (module intégré à l'Arduino UNO R4 WiFi) pour réduire la latence du contrôle de direction dans le jeu.
 
 - Intégration d'une carte RFID — Permettre l'identification du cycliste avant l'utilisation du Home Trainer :
-- associer chaque entraînement à un profil utilisateur spécifique
-- charger automatiquement des seuils d'alerte BPM personnalisés
-- conserver un historique des performances par utilisateur
+  - associer chaque entraînement à un profil utilisateur spécifique
+  - charger automatiquement des seuils d'alerte BPM personnalisés
+  - conserver un historique des performances par utilisateur
 
 
 - Notification de détection de passage — Une notification push sur smartphone ou un bip sonore sur l'Arduino confirmerait le passage sans avoir à regarder l'écran du jeu.
