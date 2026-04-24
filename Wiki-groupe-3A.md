@@ -509,21 +509,34 @@ qui affiche en temps réel :
 Plusieurs améliorations sont envisageables pour faire évoluer le système :
 
 Support de doigt rigide pour le MAX30102 — Fixer le capteur dans un support de doigt rigide afin de réduire l'impact des vibrations du vélo sur la qualité du signal PPG et obtenir des mesures physiologiques plus fiables.
+
 Communication BLE pour le contrôle de direction — Remplacer le WiFi/MQTT par du BLE natif (module intégré à l'Arduino UNO R4 WiFi) pour réduire la latence du contrôle de direction dans le jeu.
-Intégration d'une carte RFID — Permettre l'identification du cycliste avant l'utilisation du Home Trainer. Cette fonctionnalité permettrait de :
+
+Intégration d'une carte RFID — Permettre l'identification du cycliste avant l'utilisation du Home Trainer :
+
 associer chaque entraînement à un profil utilisateur spécifique
+
 charger automatiquement des seuils d'alerte BPM personnalisés
+
 conserver un historique des performances par utilisateur
-Notification de détection de passage — Améliorer le retour lors de la détection d'une salle : une notification push sur smartphone ou un bip sonore sur l'Arduino confirmerait le passage sans avoir à regarder l'écran du jeu.
+
+
+Notification de détection de passage — Une notification push sur smartphone ou un bip sonore sur l'Arduino confirmerait le passage sans avoir à regarder l'écran du jeu.
+
 Authentification MQTT — Remplacer allow_anonymous true par un système identifiants/mot de passe pour sécuriser le broker en dehors du réseau local.
-Persistance des données — Coupler Node-RED à InfluxDB + Grafana pour conserver l'historique des sessions d'entraînement et visualiser les progrès dans le temps.
 
-## Critique
+Persistance des données — Coupler Node-RED à InfluxDB + Grafana pour conserver l'historique des sessions d'entraînement.
 
-Le système présente certaines limites identifiées :
+
+## Critique — Limites du système
+Le système présente certaines limites identifiées lors des tests :
 
 Drift du gyroscope — Après quelques minutes de pédalage, l'angle dérive et le cycliste doit replacer le guidon en position neutre pour recalibrer, ce qui interrompt l'expérience de jeu.
+
 SpO₂ dégradée en mouvement — Le MAX30102 nécessite un doigt immobile pour être précis. Les vibrations du vélo affectent la qualité du signal infrarouge et produisent des valeurs instables.
+
 IP codée en dur — L'adresse IP du broker est codée dans le firmware Arduino et dans les fichiers du jeu JavaScript. Sur un réseau différent, il faut recompiler le firmware et modifier manuellement les fichiers, ce qui rend le déploiement peu flexible.
+
 Sécurité réseau — Le broker Mosquitto est en allow_anonymous, acceptable sur le réseau local fermé (RouterIotFIA4) mais inadmissible en environnement ouvert.
+
 Code monolithique — Tout le firmware est dans un seul fichier .ino. Séparer la gestion WiFi, MQTT, MPU-6050 et MAX30102 en classes ou fichiers distincts améliorerait la maintenabilité.
