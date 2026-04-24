@@ -1,4 +1,4 @@
-# Wiki HomeTrainer-Game
+# Wiki HomeTrainer-Game groupe 3
 
 Bienvenue sur le wiki du projet Home Trainer !
 
