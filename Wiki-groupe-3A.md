@@ -1,6 +1,4 @@
   - [Introduction](Introduction-2A)
-  - [Un aperçu](Apercu-2A)
-  - [Les prérequis](Prerequis-2A)
   - [Parts required](Parts-required-2A)
   - [Les branchements](Branchements-2A)
   - [Schéma Node RED](Schema-Node-RED-2A)
