@@ -6,4 +6,4 @@
 
 - [Wiki groupe 2A](Wiki-groupe-2A)
 
-- [Wiki groupe 2C](Wiki-groupe-2C)
+- [Wiki groupe 3C](Wiki-groupe-3C)
