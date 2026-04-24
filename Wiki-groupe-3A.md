@@ -90,7 +90,7 @@ Ce projet repose sur une architecture évolutive développée en trois phases su
 | Câbles Dupont M-M      | Connexions sur breadboard |
 | Câbles Dupont M-F      | Connexions capteurs |
 | Câble USB-C            | Alimentation Arduino |
-| aspberry Pi            | Héberge Mosquitto + Node-RED |
+| Raspberry Pi            | Héberge Mosquitto + Node-RED |
 
 ---
 <img width="1000" height="300" alt="composants" src="https://github.com/aiolah/HomeTrainer-Game/blob/main/images/archi2.jpeg" />
