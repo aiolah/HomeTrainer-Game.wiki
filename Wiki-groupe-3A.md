@@ -1,3 +1,5 @@
+<img width="1000" height="300" alt="composants" src="https://github.com/aiolah/HomeTrainer-Game/blob/main/images/archi2.jpeg" />
+
 # Introduction
 
 Dans ce wiki, nous présentons le système de contrôle du guidon et de monitoring 
