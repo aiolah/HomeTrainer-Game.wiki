@@ -265,4 +265,4 @@ Le capteur de pulsations constitue un point critique : les mesures obtenues ne s
 
 D’un point de vue logiciel, la gestion du temps aurait pu être optimisée. Actuellement, celle-ci repose sur un nœud d’injection dans Node-RED. Une approche plus cohérente aurait consisté à gérer le chronomètre directement côté microcontrôleur (Arduino/ESP32), puis à publier le temps écoulé via MQTT. Cela aurait permis de centraliser la logique métier côté acquisition et de simplifier le traitement dans Node-RED.
 
-Enfin, bien que l’utilisation de MQTT avec Mosquitto apporte modularité et robustesse, certaines optimisations restent possibles, notamment dans la structuration des flux de données ou dans la réduction du nombre de connexions WebSockets côté client.
+Enfin, bien que l’utilisation de MQTT avec Mosquitto apporte modularité et robustesse, certaines optimisations restent possibles, notamment dans la structuration des flux de données ou dans la réduction du nombre de connexions WebSockets côté client. Ces connexions pourraient être regroupées en une seule connexion qui recevrait toutes les valeurs en une seule fois.
