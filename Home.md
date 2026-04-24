@@ -10,4 +10,4 @@ Bienvenue sur le wiki du projet Home Trainer !
 ### Partie 2 — Par sous-groupe
 - [Wiki groupe 2A](Wiki-groupe-2A)
 - [Wiki groupe 1B](Wiki-groupe-1B)
-- [Wiki groupe 2C](Wiki-groupe-2C)
+- [Wiki groupe 3C](Wiki-groupe-3C)
