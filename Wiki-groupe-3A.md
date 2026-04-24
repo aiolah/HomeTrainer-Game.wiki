@@ -4,7 +4,7 @@ Dans ce wiki, nous présentons le système de contrôle du guidon et de monitori
 physiologique développé dans le cadre du projet **Home Trainer Connecté** en 4ᵉ 
 année du cycle ingénieur à l'ISIS.
 
-Nous sommes **Meriam BEN ALI** ,**Eya REJEB** et **Neirouz ATTIA**, et ce sous-projet constitue la partie 
+Nous sommes **Meriam BEN ALI**, **Eya REJEB** et **Neirouz ATTIA**, et ce sous-projet constitue la partie 
 **Groupe 2-A** du Home Trainer, dont l'objectif est d'instrumenter le guidon du vélo 
 pour piloter un jeu vidéo en temps réel.
 
