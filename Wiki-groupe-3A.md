@@ -45,6 +45,7 @@ Il met en évidence la capacité à :
 <img width="900" height="300" alt="nodered" src="https://github.com/aiolah/HomeTrainer-Game/blob/main/images/node-red.jpeg" />
 <img width="900" height="300" alt="nodered2" src="https://github.com/aiolah/HomeTrainer-Game/blob/main/images/homeTrainer.jpeg" />
 ---
+
 # Aperçu du Système !
 
 Ce projet repose sur une architecture évolutive développée en trois phases successives, permettant de contrôler un jeu vidéo depuis le guidon d'un home trainer et de monitorer en continu les paramètres physiologiques du cycliste. L'ensemble est orchestré par un Arduino UNO R4 WiFi et les données sont traitées puis redistribuées via Node-RED vers le jeu.
